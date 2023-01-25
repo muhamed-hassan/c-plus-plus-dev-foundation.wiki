@@ -12,6 +12,8 @@
 
 * [Processor Design](https://en.wikipedia.org/wiki/Processor_design)
 
+* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+
 ***
 
 # References:
@@ -19,6 +21,11 @@
 * [Procedural Programming](https://en.wikibooks.org/wiki/The_Computer_Revolution/Programming/Procedural_Programming)
 
 * [Microprocessor Design](https://en.wikibooks.org/wiki/Microprocessor_Design)
+
+* Operating Systems:
+  - [Reference 1](https://en.wikibooks.org/wiki/Operating_Systems)
+  - [Reference 2](https://en.wikibooks.org/wiki/Operating_System_Fundamentals)
+  - [Reference 3](https://en.wikibooks.org/wiki/Operating_System_Design)
 
 If you're a computer science undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
 
