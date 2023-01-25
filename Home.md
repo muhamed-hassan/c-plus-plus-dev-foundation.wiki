@@ -2,6 +2,10 @@
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki)
 
+* Extra topics in C++
+  - [STL](https://en.wikibooks.org/wiki/C%2B%2B_Programming/STL)
+  - [Templates](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Templates)
+
 ***
 
 # References:
