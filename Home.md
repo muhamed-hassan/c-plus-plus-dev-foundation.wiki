@@ -1,6 +1,6 @@
 # Base to start as a Junior C++ Developer:
 
-* [Foundation in Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki)
+* [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki)
 
 ***
 
