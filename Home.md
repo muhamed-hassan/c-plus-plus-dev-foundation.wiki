@@ -4,10 +4,6 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 # Base to start as a Junior C++ Developer:
 
-* [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
-
-* [Computing](https://en.wikipedia.org/wiki/Computing)
-
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki)
 
 * Extra topics in C++
@@ -34,6 +30,10 @@ The main objective of this repository is to qualify yourself by getting `hands-o
   - [Reference 1](https://en.wikibooks.org/wiki/Operating_Systems)
   - [Reference 2](https://en.wikibooks.org/wiki/Operating_System_Fundamentals)
   - [Reference 3](https://en.wikibooks.org/wiki/Operating_System_Design)
+
+* [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
+
+* [Computing](https://en.wikipedia.org/wiki/Computing)
 
 If you're a computer science undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
 
