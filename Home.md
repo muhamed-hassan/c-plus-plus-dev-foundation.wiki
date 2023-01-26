@@ -4,6 +4,10 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 # Base to start as a Junior C++ Developer:
 
+* [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
+
+* [Computing](https://en.wikipedia.org/wiki/Computing)
+
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki)
 
 * Extra topics in C++
