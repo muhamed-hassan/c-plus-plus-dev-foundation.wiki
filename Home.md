@@ -24,6 +24,8 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 # References:
 
+* [Computer Organization and Architecture](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/files/10719128/William.Stallings.-.Computer.Organization.and.Architecture.Designing.for.Performance.10th.ed.-.2016.pdf)
+
 * [Procedural Programming](https://en.wikibooks.org/wiki/The_Computer_Revolution/Programming/Procedural_Programming)
 
 * [Microprocessor Design](https://en.wikibooks.org/wiki/Microprocessor_Design)
