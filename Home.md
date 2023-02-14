@@ -6,6 +6,8 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 # Base to start as a Junior C++ Developer:
 
+* [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
+
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki)
 
 * Extra topics in C++
