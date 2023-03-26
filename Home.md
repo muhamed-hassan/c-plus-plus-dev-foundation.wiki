@@ -54,3 +54,8 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 ***
 
 Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code::Blocks-IDE) 😍
+
+***
+
+![yXcuuHCSUCR82Qlh1aSk_Work_smart](https://user-images.githubusercontent.com/17825804/227780892-948153a6-ac32-4439-8b7e-645ec92d555a.jpg)
+
