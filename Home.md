@@ -10,7 +10,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 ***
 
-# Base to start as a Junior C++ Developer:
+# Base to start:
 
 * [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
