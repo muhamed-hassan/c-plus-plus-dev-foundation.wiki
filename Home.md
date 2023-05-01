@@ -38,10 +38,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 * [Microprocessor Design](https://en.wikibooks.org/wiki/Microprocessor_Design)
 
-* Operating Systems:
-  - [Reference 1](https://en.wikibooks.org/wiki/Operating_Systems)
-  - [Reference 2](https://en.wikibooks.org/wiki/Operating_System_Fundamentals)
-  - [Reference 3](https://en.wikibooks.org/wiki/Operating_System_Design)
+* [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
 
 * [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
 
