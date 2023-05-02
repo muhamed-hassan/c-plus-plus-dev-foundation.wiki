@@ -19,6 +19,10 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 * Extra topics in C++
   - [STL](https://en.wikibooks.org/wiki/C%2B%2B_Programming/STL)
   - [Templates](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Templates)
+    - **Chapter 7 of Templates** in this [book](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view)
+      - Page 141 to Page 163
+    - **Chapter 8 of Concepts and Generic Programming** in this [book](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view) 
+      - Page 164 to Page 187
 
 * [Procedural Programming](https://en.wikipedia.org/wiki/Procedural_programming)
 
