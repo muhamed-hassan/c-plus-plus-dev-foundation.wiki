@@ -6,7 +6,7 @@
 
 # Warning ⚠️:
 
-The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a standalone corporate as banks in the **future** as a **Junior C++ Developer**.
+The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras-1) as banks in the **future** as a **Junior C++ Developer**.
 
 ***
 
