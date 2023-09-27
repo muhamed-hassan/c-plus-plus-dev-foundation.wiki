@@ -7,3 +7,7 @@
 ***
 
 ![FZd4qEYaMAAR2Fe](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/assets/17825804/0447a5e1-6821-4a94-a8a7-46321a07e5a9)
+
+***
+
+![embedded-systems-engineering-roadmap-v0-s5dk7qh7v0kb1](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/assets/17825804/4f8ff1cf-b966-4900-9818-5bc6f28333a3)
