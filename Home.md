@@ -70,3 +70,12 @@ Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_i
 
 ![yXcuuHCSUCR82Qlh1aSk_Work_smart](https://user-images.githubusercontent.com/17825804/227780892-948153a6-ac32-4439-8b7e-645ec92d555a.jpg)
 
+***
+
+![4574991-technology-circuit-boards-pcb](https://user-images.githubusercontent.com/17825804/219572365-a04f6574-3f51-4522-9008-3f338977f05b.jpg)
+
+![52-524497_electronic-circuit-hd](https://user-images.githubusercontent.com/17825804/219572431-94115b47-5685-4a66-854f-c03c1807e44f.jpg)
+
+![wp4002054](https://user-images.githubusercontent.com/17825804/219572459-e7db6c45-431c-4948-909f-77b94c3a65e6.jpg)
+
+![south-koreas-nationwide-chip-inventory-skyrockets-amid-global-issues](https://user-images.githubusercontent.com/17825804/219572484-f453f2e6-eb37-4678-bd71-1010a89d2cee.jpg)
