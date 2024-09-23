@@ -7,6 +7,8 @@
 ***
 ***
 
+![cpp_page-0001](https://github.com/user-attachments/assets/f553f4d9-cfb3-4003-aa6f-79682ff50de0)
+
 ![Roadmap](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/assets/17825804/c5dd3b6b-0354-423b-97b9-e813d6311baa)
 
 ![Embedded C Development-roadmap](https://github.com/user-attachments/assets/4781fb86-b87c-4925-bbae-1a0b8ededc59)
