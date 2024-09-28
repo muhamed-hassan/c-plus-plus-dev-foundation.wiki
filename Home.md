@@ -31,6 +31,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
       - Page 141 to Page 163
     - **Chapter 8 of Concepts and Generic Programming** in this [book](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view) 
       - Page 164 to Page 187
+  - [Reserved keywords](https://en.cppreference.com/w/cpp/keyword)
 
 * [Procedural Programming](https://en.wikipedia.org/wiki/Procedural_programming)
 
