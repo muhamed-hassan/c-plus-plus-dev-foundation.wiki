@@ -1,6 +1,4 @@
-![oskar-yildiz-gy08FXeM2L4-unsplash](https://user-images.githubusercontent.com/17825804/219601333-2e1690ee-08d8-4709-a235-5ecead74c737.jpg)
-
-![1_h4TLlisFk7XvtREAsS7C7Q](https://user-images.githubusercontent.com/17825804/219601356-ec2f51ee-8c1e-4693-a28d-14883543c824.jpeg)
+![knight__fire_sword_by_stgbr_diad5wa-fullview](https://github.com/user-attachments/assets/5cf756f2-2202-4a6d-8182-63647577c4db)
 
 ***
 
