@@ -43,6 +43,10 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 # References:
 
+* [A Complete Guide to Programming in C++](https://github.com/user-attachments/files/18298605/A.Complete.Guide.to.Programming.in.C%2B%2B.pdf)
+
+* [Beginning C++ Programming](https://github.com/user-attachments/files/18298615/Beginning.C%2B%2B.Programming.pdf)
+
 * [Computer Organization and Architecture](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/files/10719128/William.Stallings.-.Computer.Organization.and.Architecture.Designing.for.Performance.10th.ed.-.2016.pdf)
 
 * [Microprocessor Design](https://en.wikibooks.org/wiki/Microprocessor_Design)
