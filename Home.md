@@ -80,3 +80,8 @@ Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_i
 ![wp4002054](https://user-images.githubusercontent.com/17825804/219572459-e7db6c45-431c-4948-909f-77b94c3a65e6.jpg)
 
 ![south-koreas-nationwide-chip-inventory-skyrockets-amid-global-issues](https://user-images.githubusercontent.com/17825804/219572484-f453f2e6-eb37-4678-bd71-1010a89d2cee.jpg)
+
+***
+***
+
+[Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
