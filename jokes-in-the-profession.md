@@ -8,6 +8,8 @@
 
 # [Quantum computing](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Quantum-computing)
 
+# [Raspberry Pi](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Raspberry-Pi)
+
 ***
 ***
 
