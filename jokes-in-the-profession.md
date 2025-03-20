@@ -13,8 +13,6 @@
 
 ![1](https://github.com/user-attachments/assets/fa932840-cdb6-47ec-8f33-c408062273a0)
 
-![3cabc775-463e-476b-9a5e-8bca1998eefa_1920x1080](https://github.com/user-attachments/assets/d3d85ac1-aa4a-4993-8551-c2c7ae4b8cd6)
-
 ![IBM_SystemOne_Andrew_Lindemann_2](https://github.com/user-attachments/assets/bc7ff6c5-d39e-4037-90be-2118fad908d5)
 
 
