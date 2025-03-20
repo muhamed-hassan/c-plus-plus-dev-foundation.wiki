@@ -28,5 +28,14 @@
 
 ![fire_a7da07eb-4485-46bb-8ae6-12234ed8f659](https://github.com/user-attachments/assets/e3234adc-f36c-4fb9-ad79-56c2ab2f4db6)
 
+![kuka](https://github.com/user-attachments/assets/dbdb1e90-39c9-498e-817f-4dfb1c3eb601)
+
+![maxresdefault (1)](https://github.com/user-attachments/assets/e5a863f6-3705-4dce-b929-1770585afd1c)
+
+![maxresdefault](https://github.com/user-attachments/assets/73d48deb-3444-4280-90bf-2c82060aae2a)
+
+![EdPyPageScreenShot_Resized](https://github.com/user-attachments/assets/40fa098f-a475-4138-9ed1-758a33536afa)
+
+![industrial-robots-programming-languages-robotics](https://github.com/user-attachments/assets/c42dceae-17bd-4892-9f63-766089ea1820)
 
 
