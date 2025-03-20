@@ -11,8 +11,6 @@
 
 ![Roadmap](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/assets/17825804/c5dd3b6b-0354-423b-97b9-e813d6311baa)
 
-![1](https://github.com/user-attachments/assets/fa932840-cdb6-47ec-8f33-c408062273a0)
-
 ![IBM_SystemOne_Andrew_Lindemann_2](https://github.com/user-attachments/assets/bc7ff6c5-d39e-4037-90be-2118fad908d5)
 
 
