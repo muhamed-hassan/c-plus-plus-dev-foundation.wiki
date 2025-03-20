@@ -6,6 +6,8 @@
 
 # [Roadmaps to failure](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Roadmaps-to-failure)
 
+# [Quantum computing](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Quantum-computing)
+
 ***
 ***
 
