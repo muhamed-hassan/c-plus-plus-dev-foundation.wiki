@@ -6,6 +6,8 @@
 
 # [Roadmaps to failure](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Roadmaps-to-failure)
 
+# [Embedded systems](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Embedded-systems)
+
 # [Quantum computing](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Quantum-computing)
 
 # [Raspberry Pi](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Raspberry-Pi)
