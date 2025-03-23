@@ -1,0 +1,1 @@
+[jokes in the profession](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/jokes-in-the-profession) 🤪 🤡
