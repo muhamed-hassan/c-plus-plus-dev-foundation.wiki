@@ -1,6 +1,6 @@
 # Can [IoT](https://en.wikipedia.org/wiki/Internet_of_things) benefit us in our real life needs !!!???
 
-## Smart 💩 fucken homes 🏳️‍🌈 !!!???
+## [Smart 💩 fucken homes 🏳️‍🌈 !!!???](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Smart-homes)
 
 ![eF4Xy_cHQhXzt6HAHrdkKMTE2m](https://github.com/user-attachments/assets/e5949949-d9ca-4a44-8772-7385f56b5837)
 
