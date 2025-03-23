@@ -1,0 +1,1 @@
+# Can [embedded systems](https://en.wikipedia.org/wiki/Embedded_system) benefit us in our real life needs !!!???
