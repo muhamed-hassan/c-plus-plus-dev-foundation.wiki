@@ -17,3 +17,9 @@
 ![71jyAedpWNL](https://github.com/user-attachments/assets/8590ce77-3e89-4f38-a3ae-0ab0752be277)
 
 ![090_IoT-Working_ENG-2](https://github.com/user-attachments/assets/4ffa3ae6-d93a-4aea-a0eb-8e11c826f34a)
+
+![01-hero-image](https://github.com/user-attachments/assets/2b9ee5d1-7a79-4a1e-aedb-2c0793853609)
+
+![71EcYc15rsL _AC_SL1200_](https://github.com/user-attachments/assets/38c8a9da-6c17-4e4e-b16a-d160c415ab67)
+
+
