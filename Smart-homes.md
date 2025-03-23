@@ -7,3 +7,9 @@
 ![Collage-Smart-Homes](https://github.com/user-attachments/assets/0d073857-d442-47d4-9634-8f3fc94fc5f7)
 
 ![Devices on your smart home](https://github.com/user-attachments/assets/90974ac7-7897-4c3e-9575-d95073b20187)
+
+![mathematics-11-02123-g001](https://github.com/user-attachments/assets/c0fbf0fb-8ccd-4cdc-aa34-4b26139132f1)
+
+![untitled-design-21-1687168030028_a1baa108-48cf-449a-8dd6-30cccf64d8d6_2000x](https://github.com/user-attachments/assets/a5f5d01f-93ee-4b36-8797-ed96185013fe)
+
+![iot-smart-home-labels](https://github.com/user-attachments/assets/6b61cc26-4a27-4f00-bfc8-07239d05e40f)
