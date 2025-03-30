@@ -43,12 +43,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 # References:
 
-* [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
-
-* [Computing](https://en.wikipedia.org/wiki/Computing)
-
-* [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
-
 * [Digital circuits](https://en.wikibooks.org/wiki/Digital_Circuits)
 
 * [Computer Organization and Architecture](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/files/10719128/William.Stallings.-.Computer.Organization.and.Architecture.Designing.for.Performance.10th.ed.-.2016.pdf)
