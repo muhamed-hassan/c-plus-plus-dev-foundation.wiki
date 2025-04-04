@@ -46,6 +46,4 @@
 
 ![1708229855-img-1387](https://github.com/user-attachments/assets/76989ea5-deac-4416-8dd1-94272cd07606)
 
-![https___multimedia bbycastatic ca_multimedia_products_500x500_170_17084_17084687](https://github.com/user-attachments/assets/833b6229-2fac-4dbe-8da8-3e89c7d6e6f3)
-
 
