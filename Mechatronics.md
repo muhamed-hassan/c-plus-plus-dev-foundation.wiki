@@ -25,3 +25,14 @@
 ![Understanding-the-fundamentals-of-mechatronics](https://github.com/user-attachments/assets/7caa3634-0faa-48e2-85c3-35a1040f2e23)
 
 ![uofg-mechatronics-featured-photo-1-1920x600](https://github.com/user-attachments/assets/bd64d97b-94cd-436c-b63d-0537c93b273a)
+
+***
+
+# [Games:](https://en.wikipedia.org/wiki/Science,_technology,_engineering,_and_mathematics) 
+
+![UNE491_GINOBOT_Basic_Edition_ALT_5__66719](https://github.com/user-attachments/assets/ddb0e5d3-76e9-4816-83ac-a6d81f6e8889)
+
+![546864-Primary-1200Wx1200H-1200Wx1200H](https://github.com/user-attachments/assets/a575c151-d614-44b7-a7ef-f5c790a8dc00)
+
+![E51-3_1024x1024](https://github.com/user-attachments/assets/8ed342eb-aa8f-448a-bc25-ba2defffa2df)
+
