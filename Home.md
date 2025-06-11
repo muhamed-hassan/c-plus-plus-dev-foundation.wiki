@@ -16,6 +16,13 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
+# C++ programming language manufacturing purpose:
+
+Developing applications for hardware.
+
+***
+***
+
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
