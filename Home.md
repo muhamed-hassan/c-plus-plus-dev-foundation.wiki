@@ -25,7 +25,7 @@ Developing applications for hardware.
 
 Check the references section to get more information about the required topics.
 
-**
+***
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
