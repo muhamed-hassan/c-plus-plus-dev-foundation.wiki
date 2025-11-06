@@ -23,28 +23,28 @@ Developing applications for hardware.
 ***
 ***
 
+Check the references section to get more information about the required topics.
+
+**
+
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
-* [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki)
+* [Foundation of data structures and algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki)
 
 * Extra topics in C++
   - [STL](https://en.wikibooks.org/wiki/C%2B%2B_Programming/STL)
   - [Templates](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Templates)
-    - **Chapter 7 of Templates** in this [book](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view)
-      - Page 141 to Page 163
-    - **Chapter 8 of Concepts and Generic Programming** in this [book](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view) 
-      - Page 164 to Page 187
   - [Reserved keywords](https://en.cppreference.com/w/cpp/keyword)
 
-* [Procedural Programming](https://en.wikipedia.org/wiki/Procedural_programming)
+* [Procedural programming](https://en.wikipedia.org/wiki/Procedural_programming)
 
-* [Computer Architecture](https://en.wikipedia.org/wiki/Computer_architecture)
+* [Computer architecture](https://en.wikipedia.org/wiki/Computer_architecture)
 
-* [Processor Design](https://en.wikipedia.org/wiki/Processor_design)
+* [Processor design](https://en.wikipedia.org/wiki/Processor_design)
 
-* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+* [Operating systems](https://en.wikipedia.org/wiki/Operating_system)
 
 ***
 
