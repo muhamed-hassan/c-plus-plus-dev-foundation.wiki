@@ -58,8 +58,6 @@ Check the references section to get more information about the required topics.
 
 * [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
 
-* [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
-
 ***
 
 If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Engineering) undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
