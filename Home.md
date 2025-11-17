@@ -33,11 +33,6 @@ Check the references section to get more information about the required topics.
 
 * [Foundation of data structures and algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki)
 
-* Extra topics in C++
-  - [STL](https://en.wikibooks.org/wiki/C%2B%2B_Programming/STL)
-  - [Templates](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Templates)
-  - [Reserved keywords](https://en.cppreference.com/w/cpp/keyword)
-
 * [Procedural programming](https://en.wikipedia.org/wiki/Procedural_programming)
 
 * [Computer architecture](https://en.wikipedia.org/wiki/Computer_architecture)
