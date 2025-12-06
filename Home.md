@@ -37,7 +37,8 @@ Check the references section to get more information about the required topics.
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
-* Foundation of C++ programming language 
+* [Foundation of C++ programming language](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Learning-plan) 
+  - [Lab exercises](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Lab-exercises)
 
 * [Procedural programming](https://en.wikipedia.org/wiki/Procedural_programming)
 
