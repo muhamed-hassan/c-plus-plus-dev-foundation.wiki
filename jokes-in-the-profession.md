@@ -8,25 +8,11 @@
 
 # [Embedded systems](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Embedded-systems)
 
-# [Quantum computing](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Quantum-computing)
-
 # [Raspberry Pi](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Raspberry-Pi)
 
 # [Arduino](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Arduino)
 
 # [RTOS](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Real%E2%80%90time-operating-system)
-
-# [Robotics](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Robotics)
-
-# [RPA](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/RPA)
-
-# [IoT](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/IoT)
-
-# [Nano technology](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Nano-technology)
-
-# [Mechatronics](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Mechatronics)
-
-# [3D printing](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/3D-printing)
 
 ***
 ***
