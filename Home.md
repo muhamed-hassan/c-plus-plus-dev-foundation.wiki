@@ -27,11 +27,17 @@ Check the references section to get more information about the required topics.
 
 ***
 
-# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
+# Prerequisites:
 
 * [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
-* [Foundation of data structures and algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki)
+* [Introduction to algorithms and data structures](https://github.com/muhamed-hassan/ds_algo_intro)
+
+***
+
+# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
+
+* Foundation of C++ programming language 
 
 * [Procedural programming](https://en.wikipedia.org/wiki/Procedural_programming)
 
