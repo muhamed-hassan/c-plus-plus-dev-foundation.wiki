@@ -4,7 +4,7 @@
 
 Open lessons by order, then check the added links to start on.
 
-[Check the C++ programming references section](https://github.com/muhamed-hassan/basics-of-cpp/wiki#references) to get more information about the required topics.
+[Check the C++ programming references section](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki#references) to get more information about the required topics.
 
 Happy learning 😉
 
@@ -16,7 +16,7 @@ Happy learning 😉
   - [Overview](https://en.wikipedia.org/wiki/C%2B%2B)
    
 * Lesson 2
-  - [Data types](https://github.com/muhamed-hassan/basics-of-cpp/wiki/Fundamental-built%E2%80%90in-data-types)
+  - [Data types](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Fundamental-built%E2%80%90in-data-types)
   - Variables
   
 * Lesson 3
@@ -77,21 +77,21 @@ Happy learning 😉
     - Linker
 
 * Lesson 12
-  - [Enumeration](https://github.com/muhamed-hassan/basics-of-cpp/wiki/Enumeration)
+  - [Enumeration](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Enumeration)
 
 * Lesson 13
   - STL
   - Templates
 
 * Lesson 14
-  - [Comments](https://github.com/muhamed-hassan/basics-of-cpp/wiki/Comments)
+  - [Comments](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Comments)
   - [Reserved keywords](https://en.cppreference.com/w/cpp/keyword)
 
 * Lesson 15
   - Memory management
     - What is [RAM](https://en.wikipedia.org/wiki/Random-access_memory)?
-    - What is the [stack](https://github.com/muhamed-hassan/basics-of-cpp/wiki/Stack)?
-    - What is the [heap](https://github.com/muhamed-hassan/basics-of-cpp/wiki/Heap)?
+    - What is the [stack](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Stack)?
+    - What is the [heap](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Heap)?
 
 * Lesson 16
   - [ASCII characters](https://en.wikipedia.org/wiki/ASCII) 
@@ -99,7 +99,7 @@ Happy learning 😉
 * Lesson 17
   - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
     - [C++ Section](https://en.wikipedia.org/wiki/Entry_point#C_and_C++) => Just ignore others and focus on C++ one while reading but don't skip the introduction to understand more details regarding the application's entry point
-    - [Example in action](https://github.com/muhamed-hassan/basics-of-cpp/wiki/how-to-run-the-app-using-main-(-))
+    - [Example in action](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/how-to-run-the-app-using-main-(-))
 
 ***
 ***
