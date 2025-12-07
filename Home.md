@@ -38,6 +38,7 @@ Check the references section to get more information about the required topics.
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Foundation of C++ programming language](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Learning-plan) 
+  - [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
   - [Lab exercises](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Lab-exercises)
 
 * [Procedural programming](https://en.wikipedia.org/wiki/Procedural_programming)
