@@ -70,6 +70,9 @@ Happy learning 😉
   
 * Lesson 7
   - Functions
+    - Types: void and non-void
+    - Parameters and arguments
+    - What is the `return` keyword?
 
 * Lesson 8
   - Structures
