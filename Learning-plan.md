@@ -78,10 +78,6 @@ Happy learning 😉
   - Structures
 
 * Lesson 9
-  - OS topics about files handling:
-    - What is a [file](https://en.wikipedia.org/wiki/File_system)?
-    - What is a [file format](https://en.wikipedia.org/wiki/File_format)?
-    - What is a [file extension](https://en.wikipedia.org/wiki/Filename_extension)?
   - File handling:
     - How to create file?
     - How to delete a file?
