@@ -31,7 +31,7 @@ Check the references section to get more information about the required topics.
 
 * [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
-* [Introduction to algorithms and data structures](https://github.com/muhamed-hassan/ds_algo_intro)
+* [Operating systems](https://github.com/muhamed-hassan/operating-systems)
 
 ***
 
@@ -46,8 +46,6 @@ Check the references section to get more information about the required topics.
 * [Computer architecture](https://en.wikipedia.org/wiki/Computer_architecture)
 
 * [Processor design](https://en.wikipedia.org/wiki/Processor_design)
-
-* [Operating systems](https://en.wikipedia.org/wiki/Operating_system)
 
 ***
 
@@ -72,8 +70,6 @@ Check the references section to get more information about the required topics.
 * [Computer Organization and Architecture](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/files/10719128/William.Stallings.-.Computer.Organization.and.Architecture.Designing.for.Performance.10th.ed.-.2016.pdf)
 
 * [Microprocessor Design](https://en.wikibooks.org/wiki/Microprocessor_Design)
-
-* [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
 
 ***
 
