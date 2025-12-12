@@ -45,8 +45,6 @@ Check the references section to get more information about the required topics.
 
 * [Computer architecture](https://en.wikipedia.org/wiki/Computer_architecture)
 
-* [Processor design](https://en.wikipedia.org/wiki/Processor_design)
-
 ***
 
 [Source code](https://en.wikipedia.org/wiki/Source_code) [file](https://en.wikipedia.org/wiki/Computer_file) has [extension](https://en.wikipedia.org/wiki/Filename_extension) of `.cpp`
@@ -68,8 +66,6 @@ Check the references section to get more information about the required topics.
 * [Digital circuits](https://en.wikibooks.org/wiki/Digital_Circuits)
 
 * [Computer Organization and Architecture](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/files/10719128/William.Stallings.-.Computer.Organization.and.Architecture.Designing.for.Performance.10th.ed.-.2016.pdf)
-
-* [Microprocessor Design](https://en.wikibooks.org/wiki/Microprocessor_Design)
 
 ***
 
