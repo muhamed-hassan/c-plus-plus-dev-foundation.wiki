@@ -29,8 +29,6 @@ Check the references section to get more information about the required topics.
 
 # Prerequisites:
 
-* [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
-
 * [Operating systems](https://github.com/muhamed-hassan/operating-systems)
 
 ***
