@@ -44,7 +44,6 @@ Happy learning 😉
     - Logical: `&&, ||`
     - Unary operators: `++, --`
     - Operators precedence
-  - [Truth table](https://en.wikipedia.org/wiki/Truth_table)
  
 * Lesson 4 
   - Flow of control
