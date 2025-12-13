@@ -23,10 +23,6 @@ Developing applications for hardware.
 ***
 ***
 
-Check the references section to get more information about the required topics.
-
-***
-
 # Prerequisites:
 
 * [Computer organization and architecture](https://github.com/muhamed-hassan/computer-organization-and-architecture)
