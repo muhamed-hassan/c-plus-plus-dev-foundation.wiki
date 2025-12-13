@@ -29,7 +29,7 @@ Check the references section to get more information about the required topics.
 
 # Prerequisites:
 
-* [Digital circuits](https://github.com/muhamed-hassan/digital-circuits)
+* [Computer organization and architecture](https://github.com/muhamed-hassan/computer-organization-and-architecture)
 
 ***
 
@@ -38,8 +38,6 @@ Check the references section to get more information about the required topics.
 * [Foundation of C++ programming language](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Learning-plan) 
   - [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
   - [Lab exercises](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Lab-exercises)
-
-* [Computer architecture](https://en.wikipedia.org/wiki/Computer_architecture)
 
 ***
 
@@ -58,8 +56,6 @@ Check the references section to get more information about the required topics.
   - [A tour of C++](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view?usp=share_link)
   - [learncpp](https://www.learncpp.com/)
   - [cppreference](https://en.cppreference.com/)
-
-* [Computer Organization and Architecture](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/files/10719128/William.Stallings.-.Computer.Organization.and.Architecture.Designing.for.Performance.10th.ed.-.2016.pdf)
 
 ***
 
