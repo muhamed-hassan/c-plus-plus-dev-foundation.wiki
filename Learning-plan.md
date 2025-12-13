@@ -74,44 +74,47 @@ Happy learning 😉
     - What is the `return` keyword?
 
 * Lesson 8
-  - Structures
+  - [Procedural programming](https://en.wikipedia.org/wiki/Procedural_programming)
 
 * Lesson 9
+  - Structures
+
+* Lesson 10
   - File handling:
     - How to create file?
     - How to delete a file?
     - How to read a file?
     - How to write to a file?
 
-* Lesson 10
+* Lesson 11
   - Pointers
 
-* Lesson 11
+* Lesson 12
   - Compiler
     - Preprocessor
     - Linker
 
-* Lesson 12
+* Lesson 13
   - [Enumeration](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Enumeration)
 
-* Lesson 13
+* Lesson 14
   - STL
   - Templates
 
-* Lesson 14
+* Lesson 15
   - [Comments](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Comments)
   - [Reserved keywords](https://en.cppreference.com/w/cpp/keyword)
 
-* Lesson 15
+* Lesson 16
   - Memory management
     - What is [RAM](https://en.wikipedia.org/wiki/Random-access_memory)?
     - What is the [stack](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Heap)?
 
-* Lesson 16
+* Lesson 17
   - [ASCII characters](https://en.wikipedia.org/wiki/ASCII) 
 
-* Lesson 17
+* Lesson 18
   - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
     - [C++ Section](https://en.wikipedia.org/wiki/Entry_point#C_and_C++) => Just ignore others and focus on C++ one while reading but don't skip the introduction to understand more details regarding the application's entry point
     - [Example in action](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/how-to-run-the-app-using-main-(-))
