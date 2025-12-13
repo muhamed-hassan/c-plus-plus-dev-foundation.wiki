@@ -29,7 +29,7 @@ Check the references section to get more information about the required topics.
 
 # Prerequisites:
 
-* [Operating systems](https://github.com/muhamed-hassan/operating-systems)
+* [Digital circuits](https://github.com/muhamed-hassan/digital-circuits)
 
 ***
 
@@ -58,8 +58,6 @@ Check the references section to get more information about the required topics.
   - [A tour of C++](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view?usp=share_link)
   - [learncpp](https://www.learncpp.com/)
   - [cppreference](https://en.cppreference.com/)
-
-* [Digital circuits](https://en.wikibooks.org/wiki/Digital_Circuits)
 
 * [Computer Organization and Architecture](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/files/10719128/William.Stallings.-.Computer.Organization.and.Architecture.Designing.for.Performance.10th.ed.-.2016.pdf)
 
