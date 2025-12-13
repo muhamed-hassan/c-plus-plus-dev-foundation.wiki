@@ -39,8 +39,6 @@ Check the references section to get more information about the required topics.
   - [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
   - [Lab exercises](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Lab-exercises)
 
-* [Procedural programming](https://en.wikipedia.org/wiki/Procedural_programming)
-
 * [Computer architecture](https://en.wikipedia.org/wiki/Computer_architecture)
 
 ***
