@@ -80,41 +80,44 @@ Happy learning 😉
   - Structures
 
 * Lesson 10
+  - Structure name (noun) vs. function name (verb)
+
+* Lesson 11
   - File handling:
     - How to create file?
     - How to delete a file?
     - How to read a file?
     - How to write to a file?
 
-* Lesson 11
+* Lesson 12
   - Pointers
 
-* Lesson 12
+* Lesson 13
   - Compiler
     - Preprocessor
     - Linker
 
-* Lesson 13
+* Lesson 14
   - [Enumeration](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Enumeration)
 
-* Lesson 14
+* Lesson 15
   - STL
   - Templates
 
-* Lesson 15
+* Lesson 16
   - [Comments](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Comments)
   - [Reserved keywords](https://en.cppreference.com/w/cpp/keyword)
 
-* Lesson 16
+* Lesson 17
   - Memory management
     - What is [RAM](https://en.wikipedia.org/wiki/Random-access_memory)?
     - What is the [stack](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Heap)?
 
-* Lesson 17
+* Lesson 18
   - [ASCII characters](https://en.wikipedia.org/wiki/ASCII) 
 
-* Lesson 18
+* Lesson 19
   - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
     - [C++ Section](https://en.wikipedia.org/wiki/Entry_point#C_and_C++) => Just ignore others and focus on C++ one while reading but don't skip the introduction to understand more details regarding the application's entry point
     - [Example in action](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/how-to-run-the-app-using-main-(-))
