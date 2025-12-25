@@ -117,10 +117,6 @@ Happy learning 😉
 * Lesson 18
   - [ASCII characters](https://en.wikipedia.org/wiki/ASCII) 
 
-* Lesson 19
-  - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
-    - [C++ Section](https://en.wikipedia.org/wiki/Entry_point#C_and_C++) => Just ignore others and focus on C++ one while reading but don't skip the introduction to understand more details regarding the application's entry point
-
 ***
 ***
 
