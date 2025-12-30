@@ -114,9 +114,6 @@ Happy learning 😉
     - What is the [stack](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Heap)?
 
-* Lesson 18
-  - [ASCII characters](https://en.wikipedia.org/wiki/ASCII) 
-
 ***
 ***
 
