@@ -41,6 +41,10 @@ Developing applications for hardware.
 
 ***
 
+It's nice to have a look a bit on [code review](https://github.com/muhamed-hassan/code_review_guideline).
+
+***
+
 ![giphy-1](https://github.com/user-attachments/assets/65f1f1eb-dfc3-447c-9fe1-954d087322d6)
 
 ***
