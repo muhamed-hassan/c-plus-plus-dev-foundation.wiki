@@ -35,7 +35,6 @@ Developing applications for hardware.
   - [C++ programming language - wikibook](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
   - [A complete guide to programming in C++](https://github.com/user-attachments/files/18298605/A.Complete.Guide.to.Programming.in.C%2B%2B.pdf)
   - [Beginning C++ programming](https://github.com/user-attachments/files/18298615/Beginning.C%2B%2B.Programming.pdf)
-  - [A tour of C++](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view?usp=share_link)
   - [learncpp](https://www.learncpp.com/)
   - [cppreference](https://en.cppreference.com/)
 
