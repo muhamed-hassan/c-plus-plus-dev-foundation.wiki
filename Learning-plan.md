@@ -101,7 +101,7 @@ Happy learning 😉
   - [Enumeration](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Enumeration)
 
 * Lesson 15
-  - STL
+  - [STL](https://en.wikipedia.org/wiki/Standard_Template_Library) (Implemented data structures in C++)
   - Templates
 
 * Lesson 16
