@@ -2,7 +2,7 @@
 
 ***
 
-# Hello-world example:
+# Program entry-point:
 
 ```
 #include <iostream>
