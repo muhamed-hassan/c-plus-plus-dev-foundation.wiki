@@ -44,7 +44,7 @@ Developing applications for hardware.
 
 # Tools:
 
-* Happy coding with [**Code-Blocks IDE**](https://en.wikipedia.org/wiki/Code::Blocks)
+* Happy coding with [Code-Blocks IDE](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation/wiki/Code::Blocks-IDE)
 
 * Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
 
