@@ -40,6 +40,18 @@ Developing applications for hardware.
 
 ***
 
+***
+
+# Tools:
+
+* Happy coding with [**Code-Blocks IDE**](https://en.wikipedia.org/wiki/Code::Blocks)
+
+* Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
+
+* [Git](https://github.com/muhamed-hassan/code_review_guideline/wiki/work%E2%80%90routine)
+
+***
+
 It's nice to have a look a bit on [code review](https://github.com/muhamed-hassan/code_review_guideline).
 
 ***
